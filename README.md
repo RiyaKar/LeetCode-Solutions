@@ -1,1 +1,2 @@
-POTD Solutions to Leetcode
+POTD solutions to LeetCode
+
